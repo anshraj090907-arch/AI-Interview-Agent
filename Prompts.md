@@ -4,35 +4,13 @@ This file contains the prompts used during the development of **AI Interview Age
 
 The prompts are organized into three stages:
 
-1. **Code Extraction / Recreation** — ChatGPT
-2. **Live URL / Application Generation** — Lovable
+1. **Application Generation / Live URL** — Lovable
+2. **Code Extraction / Recreation** — ChatGPT
 3. **README.md Generation** — ChatGPT
 
 ---
 
-# 1. 🔧 Code Extraction
-
-## From ChatGPT
-
-### Prompt
-
-> [https://agent-asker.lovable.app/](https://agent-asker.lovable.app/)
->
-> By analyzing this app deeply give me well-structured code format in .zip file format
-
-### Purpose
-
-This prompt was used to analyze the publicly accessible application and request a structured, reusable codebase that could be:
-
-- Opened in VS Code or another IDE
-- Run locally
-- Organized into a professional project structure
-- Uploaded to GitHub
-- Used as the foundation for further development
-
----
-
-# 2. 🚀 Live URL / Application Generation
+# 1. 🚀 Application Generation / Live URL 
 
 ## From Lovable
 
@@ -152,7 +130,11 @@ This prompt was used to analyze the publicly accessible application and request 
 > Make a mobile app by which AI interviews can work and the frontend and backend will work simultaneously.
 >
 > The application should be completely AI-based and should also contain a voice module through which a person or user can communicate with the AI interviewer using voice.
-
+>
+> ## Resulting Live URL
+>
+> (https://agent-asker.lovable.app/)
+>
 ### Purpose
 
 This prompt defines the core product requirements for the AI Interview Agent, including:
@@ -169,6 +151,29 @@ This prompt defines the core product requirements for the AI Interview Agent, in
 - AI-powered frontend and backend
 - Voice-based interaction
 - Mobile-first experience
+
+---
+
+
+# 2. 🔧 Code Extraction
+
+## From ChatGPT
+
+### Prompt
+
+> (https://agent-asker.lovable.app/)
+>
+> By analyzing this app deeply give me well-structured code format in .zip file format
+
+### Purpose
+
+This prompt was used to analyze the publicly accessible application and request a structured, reusable codebase that could be:
+
+- Opened in VS Code or another IDE
+- Run locally
+- Organized into a professional project structure
+- Uploaded to GitHub
+- Used as the foundation for further development
 
 ---
 
